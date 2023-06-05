@@ -9,9 +9,9 @@
 * [Diagrama de contexto](https://github.com/Poppen1/inf236/wiki/Diagrama-de-contexto)
 * [Modelo de dominio](https://github.com/Poppen1/inf236/wiki/Modelo-de-dominio)
 * Historias de Usuario:
-  * [HU1](https://github.com/Poppen1/inf236/issues/3).
+  * [HU1](https://github.com/Poppen1/inf236/issues/1).
   * [HU2](https://github.com/Poppen1/inf236/issues/2).
-  * [HU3](https://github.com/Poppen1/inf236/issues/1).
+  * [HU3](https://github.com/Poppen1/inf236/issues/3).
 * [Diagrama de secuencia](https://github.com/Poppen1/inf236/wiki/Diagrama-de-secuencia)
 * [Evidencia de que se levanto el proyecto](https://github.com/Poppen1/inf236/wiki/evidencia)
 * [Vista HU1](https://github.com/Poppen1/inf236/wiki/vista-basica-HU)
