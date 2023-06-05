@@ -9,9 +9,9 @@
 * [Diagrama de contexto](https://github.com/Poppen1/inf236/wiki/Diagrama-de-contexto)
 * [Modelo de dominio](https://github.com/Poppen1/inf236/wiki/Modelo-de-dominio)
 * Historias de Usuario:
-  * [HU1](/tabata.ahumada/inf236-2023-1-par201-grupo-05/-/issues/1 "Ingreso información paciente urgencia (enfermera)").
-  * [HU2](/tabata.ahumada/inf236-2023-1-par201-grupo-05/-/issues/2 "Análisis veloz de la gravedad de casos (médico)").
-  * [HU3](/tabata.ahumada/inf236-2023-1-par201-grupo-05/-/issues/3 "Revisión rápida de receta (enfermería/farmacia)").
+  * [HU1](https://github.com/Poppen1/inf236/issues/3).
+  * [HU2](https://github.com/Poppen1/inf236/issues/2).
+  * [HU3](https://github.com/Poppen1/inf236/issues/1).
 * [Diagrama de secuencia](https://github.com/Poppen1/inf236/wiki/Diagrama-de-secuencia)
 * [Evidencia de que se levanto el proyecto](https://github.com/Poppen1/inf236/wiki/evidencia)
 * [Vista HU1](https://github.com/Poppen1/inf236/wiki/vista-basica-HU)
