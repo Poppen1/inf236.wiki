@@ -14,7 +14,7 @@
   * [HU3](/tabata.ahumada/inf236-2023-1-par201-grupo-05/-/issues/3 "Revisión rápida de receta (enfermería/farmacia)").
 * [Diagrama de secuencia](https://github.com/Poppen1/inf236/wiki/Diagrama-de-secuencia)
 * [Evidencia de que se levanto el proyecto](https://github.com/Poppen1/inf236/wiki/evidencia)
-* [Vista HU1](https://gitlab.inf.utfsm.cl/tabata.ahumada/inf236-2023-1-par201-grupo-05/-/wikis/Vista-B%C3%A1sica-HU "Vista HU")
+* [Vista HU1](https://github.com/Poppen1/inf236/wiki/vista-basica-HU)
 
 ## Objetivos y criterios del equipo:
 
