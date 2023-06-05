@@ -6,7 +6,7 @@
 
 ## Paginas:
 
-* [Diagrama de contexto](Diagrama de contexto)
+* [Diagrama de contexto](Diagrama_de_contexto)
 * [Modelo de dominio](Modelo de dominio)
 * Historias de Usuario:
   * [HU1](/tabata.ahumada/inf236-2023-1-par201-grupo-05/-/issues/1 "Ingreso información paciente urgencia (enfermera)").
