@@ -7,7 +7,7 @@
 ## Paginas:
 
 * [Diagrama de contexto](https://github.com/Poppen1/inf236/wiki/Diagrama-de-contexto)
-* [Modelo de dominio](Modelo de dominio)
+* [Modelo de dominio](https://github.com/Poppen1/inf236/wiki/Modelo-de-dominio)
 * Historias de Usuario:
   * [HU1](/tabata.ahumada/inf236-2023-1-par201-grupo-05/-/issues/1 "Ingreso información paciente urgencia (enfermera)").
   * [HU2](/tabata.ahumada/inf236-2023-1-par201-grupo-05/-/issues/2 "Análisis veloz de la gravedad de casos (médico)").
