@@ -11,7 +11,8 @@ Caso de Fallo:
 
 * Usar usuarios y/o contraseñas incorrectas.
 
-![login](uploads/e1528b44abbe3425259076db0192e149/login.png)
+![ddddd](https://github.com/Poppen1/inf236/assets/74991489/a2c8051a-71af-4d5e-90a8-a88e8991812b)
+
 
 Menu para seleccionar opción a realizar.
 
@@ -23,7 +24,8 @@ Caso de Fallo:
 
 * Seleccionar campos inhabilitados o en mantención.
 
-![menu](uploads/b8368d70e64ee8d335d5d59c3536d0d5/menu.png)
+![eeeeeee](https://github.com/Poppen1/inf236/assets/74991489/66f84b10-5f0b-49d8-9d56-6a847abf936a)
+
 
 Vista de ingreso de paciente.
 
@@ -37,4 +39,4 @@ Caso de Fallo:
 * Usar un usuario sin credenciales de creación o modificación de fichas.
 * No rellenar campos obligatorios.
 
-![vista](uploads/669613283a060efd51147e091856008f/vista.png)
+![fffff](https://github.com/Poppen1/inf236/assets/74991489/e342c0d2-61d5-46a8-b944-ffe3cf7ac8bc)
