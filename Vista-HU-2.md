@@ -1,6 +1,6 @@
 Esta vista es mas básica que la anterior por temas de la migración.
 
-Antes de explicar lo realizado, cabe recalcar de que existen algunos inconvenientes con el proyecto y la migración desde GitLab, que la conexión con MongoDB.
+Antes de explicar lo realizado, cabe recalcar de que existen algunos inconvenientes con el proyecto y la migración desde GitLab, que la conexión con MongoDB. Por lo que lo siguiente es un simple prototipo de la pagina, esperando poder hacer la conexión con la base de datos.
 
 Esta es la vista de la HU 2, esta nos pide ordenar la lista de espera por medio del valor del "Triage".
 
