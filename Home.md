@@ -15,6 +15,7 @@
 * [Diagrama de secuencia](https://github.com/Poppen1/inf236/wiki/Diagrama-de-secuencia)
 * [Evidencia de que se levanto el proyecto](https://github.com/Poppen1/inf236/wiki/evidencia)
 * [Vista HU1](https://github.com/Poppen1/inf236/wiki/vista-basica-HU)
+* [Vista HU2](https://github.com/Poppen1/inf236/wiki/Vista-HU-2)
 
 ## Objetivos y criterios del equipo:
 
