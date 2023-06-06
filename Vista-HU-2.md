@@ -1,5 +1,7 @@
 Esta vista es mas básica que la anterior por temas de la migración.
 
+Antes de explicar lo realizado, cabe recalcar de que existen algunos inconvenientes con el proyecto y la migración desde GitLab, que la conexión con MongoDB.
+
 Esta es la vista de la HU 2, esta nos pide ordenar la lista de espera por medio del valor del "Triage".
 
 ![](https://cdn.discordapp.com/attachments/1108954949456498728/1115448293493842030/image.png)
