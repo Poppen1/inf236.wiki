@@ -16,7 +16,7 @@
 * [Evidencia de que se levanto el proyecto](https://github.com/Poppen1/inf236/wiki/evidencia)
 * [Vista HU1](https://github.com/Poppen1/inf236/wiki/vista-basica-HU)
 * [Vista HU2](https://github.com/Poppen1/inf236/wiki/Vista-HU-2)
-  *[Codigo Fuente](https://github.com/Poppen1/inf236/wiki/Codigo-Fuente)
+  * [Codigo Fuente](https://github.com/Poppen1/inf236/wiki/Codigo-Fuente)
 
 ## Objetivos y criterios del equipo:
 
