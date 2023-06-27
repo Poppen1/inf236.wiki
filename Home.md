@@ -35,4 +35,4 @@ Desarrollo de una aplicación para la modernización del sistema de urgencias de
 
 - Prototipo en ambiente local: Éxito.
 - Implementación de prototipo en servidor: Fracaso.
-* Fallo en realizar conexiones y/o instanciar servidor.
+  * Fallo en realizar conexiones y/o instanciar servidor.
