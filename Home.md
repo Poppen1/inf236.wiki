@@ -34,5 +34,11 @@ Desarrollo de una aplicación para la modernización del sistema de urgencias de
 ## Nota Proyecto (Auto-Evaluación): Mediocre.
 
 - Prototipo en ambiente local: Éxito.
+  * Se creo el proyecto(Alpha) en un ambiente local, funcionando correctamente.
+  * Se cumple con lo esperado de las HU, con excepción de casos borde.
+
 - Implementación de prototipo en servidor: Fracaso.
   * Fallo en realizar conexiones y/o instanciar servidor.
+  * Al no realizar el proyecto inicialmente desde el servidor, nos faltaban métodos para el 100% del funcionamiento.
+  * Al hacer la migración de local a servidor, nos dimos cuenta de la falta de aspectos clave.
+  * Debido a problemas técnicos no pudimos implementar de manera correcta el prototipo en el servidor.
