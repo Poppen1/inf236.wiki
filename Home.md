@@ -31,7 +31,7 @@ Desarrollo de una aplicación para la modernización del sistema de urgencias de
 * Auxiliares.
 * Encargados de farmacia.
 
-## Nota Proyecto (Auto-Evaluación): Mediocre.
+## Nota Proyecto (Auto-Evaluación): Medianamente Bueno.
 
 - Prototipo en ambiente local: Éxito.
   * Se creo el proyecto(Alpha) en un ambiente local, funcionando correctamente.
